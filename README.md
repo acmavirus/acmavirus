@@ -22,14 +22,7 @@ I am a passionate developer dedicated to building server management systems, aut
 * **Mobile:** Flutter, iOS Development (Xcode, App Store Connect).
 * **DevOps & Infrastructure:** Docker, aaPanel, Nginx, Chrome DevTools Protocol (CDP).
 * **Others:** WordPress Plugin Development, Discord Bot API.
-
----
-
-### 📊 GitHub Activity
-
-![Nam's GitHub stats](https://github-readme-stats.vercel.app/api?username=acmavirus&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=acmavirus&layout=compact&theme=radical)
-
+  
 ---
 
 ### 📫 Connect with Me
